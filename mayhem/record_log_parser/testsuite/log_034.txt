@@ -1,0 +1,2 @@
+OUTPUT	TUPLE	2	tuple<i32, f64>
+OUTPUT	INT	5

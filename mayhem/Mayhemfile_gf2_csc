@@ -1,0 +1,9 @@
+project: savantenvs/cuda-quantum
+target: gf2_csc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/gf2_csc/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_gf2_csc
+    libfuzzer: true
+    timeout: 5

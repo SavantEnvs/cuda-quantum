@@ -1,0 +1,28 @@
+HEADER	schema_id	labeled
+HEADER	schema_version	1.0
+START
+METADATA	entry_point
+METADATA	output_labeling_schema	schema_id
+METADATA	output_names	[[[0,[0,"r00000"]],[1,[1,"r00001"]]]]
+METADATA	qir_profiles	adaptive_profile
+METADATA	required_num_qubits	2
+METADATA	required_num_results	2
+OUTPUT	ARRAY	2	array<i1 x 2>
+OUTPUT	RESULT	1	r00000
+OUTPUT	RESULT	1	r00001
+END	0
+START
+OUTPUT	ARRAY	2	array<i1 x 2>
+OUTPUT	RESULT	1	r00000
+OUTPUT	RESULT	1	r00001
+END	0
+START
+OUTPUT	ARRAY	2	array<i1 x 2>
+OUTPUT	RESULT	0	r00000
+OUTPUT	RESULT	0	r00001
+END	0
+START
+OUTPUT	ARRAY	2	array<i1 x 2>
+OUTPUT	RESULT	1	r00000
+OUTPUT	RESULT	1	r00001
+END	0

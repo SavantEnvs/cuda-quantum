@@ -1,0 +1,9 @@
+project: savantenvs/cuda-quantum
+target: ahs_json
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ahs_json/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_ahs_json
+    libfuzzer: true
+    timeout: 5

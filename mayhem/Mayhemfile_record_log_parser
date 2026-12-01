@@ -1,0 +1,9 @@
+project: savantenvs/cuda-quantum
+target: record_log_parser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/record_log_parser/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_record_log_parser
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,19 @@
+HEADER	schema_id	labeled
+START
+METADATA	qir_profiles	base_profile
+OUTPUT	ARRAY	2	array<i16 x 2>
+OUTPUT	INT	2345	[0]
+OUTPUT	INT	4567	[1]
+END	0
+START
+METADATA	qir_profiles	base_profile
+OUTPUT	ARRAY	2	array<i16 x 2>
+OUTPUT	INT	7890	[1]
+OUTPUT	INT	5678	[0]
+END	0
+START
+METADATA	qir_profiles	base_profile
+OUTPUT	ARRAY	2	array<i16 x 2>
+OUTPUT	INT	1234	[1]
+OUTPUT	INT	6789	[0]
+END	0
